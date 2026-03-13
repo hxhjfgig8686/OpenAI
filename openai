@@ -1,0 +1,13 @@
+from openai import OpenAI
+
+client = OpenAI(
+  api_key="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"
+)
+
+response = client.responses.create(
+  model="gpt-5-nano",
+  input="write a haiku about ai",
+  store=True,
+)
+
+print(response.output_text);
